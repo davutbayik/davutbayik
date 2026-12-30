@@ -24,9 +24,9 @@ I’m currently working on data science projects related to building AI agents, 
 
 ### 🔧 Skills & Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=py,ai,js,php,mysql,html,css,ai,git,selenium,tensorflow,pytorch,sklearn,flask,fastapi)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,ai,js,php,mysql,html,css,git,selenium,tensorflow,pytorch,sklearn,flask,fastapi)](https://skillicons.dev)
 - **Programming Languages**: Python, SQL, Javascript, Php, HTML/CSS
-- **Frameworks & Libraries**: CrewAI, Langgraph, PyTorch, Tensorflow, Scikit-learn, Pandas, Numpy, Streamlit, Flask, FastAPI, FPDF, Xlswriter, PyQt6, Tkinter, PyGame, Tailwindcss, React
+- **Frameworks & Libraries**: CrewAI, Langchain, Langgraph, PyTorch, Tensorflow, Scikit-learn, Pandas, Numpy, Streamlit, Flask, FastAPI, FPDF, Xlswriter, PyQt6, Tkinter, PyGame, Tailwindcss, React
 - **Tools & Platforms**: GitHub, Jupyter, VS Code, Docker, AWS, Google Cloud
 - **Databases**: PostgreSQL, MySQL, MsSQL, MongoDB
 
